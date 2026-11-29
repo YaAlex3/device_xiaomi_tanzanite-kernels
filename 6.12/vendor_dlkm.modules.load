@@ -94,7 +94,6 @@ mtk-cqdma.ko
 mcupm.ko
 mtk-dvfsrc-start.ko
 cpudvfs.ko
-mtk_perf_ioctl.ko
 cfg80211.ko
 sspm_v3.ko
 wmt_drv.ko
@@ -135,20 +134,12 @@ mtk_cm_mgr_legacy_v1.ko
 mtk_cm_mgr_mt6789.ko
 hf_manager.ko
 sensorhub.ko
-uload_ind.ko
-load_track.ko
-cpuqos_v3.ko
 widevine_driver.ko
 mtk_perf_common.ko
 perf_common_v.ko
 arm_dsu_pmu.ko
-scheduler.ko
-cpufreq_sugov_ext.ko
-vip_engine.ko
-task_turbo.ko
 simtray.ko
 mi_rmap_efficiency.ko
-mtk_core_ctl.ko
 powerhal_cpu_ctrl.ko
 touch_boost.ko
 mtk_ioctl_touch_boost.ko
@@ -161,8 +152,6 @@ rfkill.ko
 mac80211.ko
 libarc4.ko
 fmradio_drv_mt6631_6635.ko
-mtk_fpsgo_v3.ko
-fpsgo.ko
 sec.ko
 mtk_disp_sec.ko
 vdec-fmt.ko

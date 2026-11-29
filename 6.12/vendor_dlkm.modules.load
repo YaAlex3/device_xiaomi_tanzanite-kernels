@@ -1,7 +1,6 @@
 iorap2.ko
 nfc_i2c.ko
 mtk-ssc.ko
-mtk-ssc-dbg-v2.ko
 devmpu.ko
 ccidvfs.ko
 mtk_gpu_hal.ko
@@ -87,7 +86,6 @@ gz_ipc_mod.ko
 gz_tz_system.ko
 trusted_mem.ko
 mtk_sec_heap.ko
-mtk_heap_debug.ko
 iommu_gz.ko
 cmdq-sec-drv.ko
 mtk-cqdma.ko
@@ -112,9 +110,7 @@ mtk_irtx_pwm.ko
 xiaomi.ko
 lct_tp.ko
 mtk-lpm-legacy.ko
-mtk-lpm-dbg-common-v1-legacy.ko
 mtk-lpm-plat-v1-legacy.ko
-mtk-lpm-dbg-mt6789-legacy.ko
 mtk_rpmsg_mbox.ko
 mtk-mbox.ko
 mtk_tinysys_ipi.ko
@@ -156,8 +152,6 @@ sec.ko
 mtk_disp_sec.ko
 vdec-fmt.ko
 mtk-swpm-legacy.ko
-mtk-swpm-dbg-common-v1-legacy.ko
-mtk-swpm-dbg-v6789.ko
 clk-disable-unused.ko
 mtk-pm-domain-disable-unused.ko
 mi_thermal_message.ko

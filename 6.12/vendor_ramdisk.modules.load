@@ -1,13 +1,11 @@
 mkp.ko
 bootprof.ko
-dbgtop-drm.ko
 mrdump.ko
 mtk_sync.ko
 miev.ko
 mtk_disp_notify.ko
 hq_notify.ko
 aee_aed.ko
-aee_hangdet.ko
 monitor_hang.ko
 mtk_printk_ctrl.ko
 log_store.ko
@@ -40,7 +38,6 @@ clk-bringup.ko
 pd-chk-mt6789.ko
 clk-fmeter-mt6789.ko
 clk-chk-mt6789.ko
-clk-dbg-mt6789.ko
 mtk_dramc.ko
 mtk-dvfsrc.ko
 mtk-dvfsrc-regulator.ko
@@ -55,7 +52,6 @@ spi-mt65xx.ko
 mmprofile.ko
 mtk-icc-core.ko
 mtk-mmdvfs-ftrace.ko
-mtk-mmdebug-vcp-stub.ko
 mtk-mmdvfs.ko
 mtk-mmdvfs-debug.ko
 mtk-mm-monitor-controller.ko
@@ -82,7 +78,6 @@ rt4831a_drv.ko
 mtk_panel_ext.ko
 panel-o7-38-0c-0a-dsc-vdo.ko
 mediatek_drm_v1.ko
-aee_rs.ko
 phy-generic.ko
 phy-mtk-tphy.ko
 musb_hdrc.ko
@@ -90,7 +85,6 @@ musb_main.ko
 usb_meta.ko
 mtk-pmic-wrap.ko
 mt6397.ko
-mt63xx-debug.ko
 mt6358-regulator.ko
 cqhci.ko
 mtk-mmc-dbg.ko
